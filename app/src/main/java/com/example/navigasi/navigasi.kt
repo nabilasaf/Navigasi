@@ -46,4 +46,4 @@ fun DataApp(
     }
 }
 
-private fun cancelAndBackToFormulir(){}
+private fun cancelAndBackToFormulir(navController: NavHostController){}
