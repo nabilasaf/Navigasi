@@ -1,13 +1,15 @@
 package com.example.navigasi
 
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.rememberNavController
-import java.lang.reflect.Modifier
+
 
 enum class Navigasi {
     Formulir,
@@ -21,7 +23,9 @@ fun DataApp(
 ){
     Scaffold { isiRuang->
         NavHost(
-            navController =
+            navController =navController,
+            startDestination = Navigasi.Formulir.name,
+            modifier = Modifier.padding(isiRuang)
         )
     }
 }
