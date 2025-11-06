@@ -48,7 +48,7 @@ fun FormIsian(
                 label = {Text(text = "Nama Lengkap")},
                 onValueChange = {},
             )
-
+            HorizontalDivider()
         }
     }
 }
