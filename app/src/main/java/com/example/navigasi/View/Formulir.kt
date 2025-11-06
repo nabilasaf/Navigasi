@@ -2,6 +2,8 @@ package com.example.navigasi.View
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -53,7 +55,15 @@ fun FormIsian(
                 .width(width = 250.dp),
                 thickness = 1.dp,
                 color = Color.Red)
-            OutlinedTextField()
+            OutlinedTextField(
+                value = "",
+                singleLine = true,
+                modifier = Modifier
+                    .width(width = 250.dp),
+                label = {Text(text = "Alamat")},
+                onValueChange = {},
+                )
+            Spacer(modifier = Modifier.height(height = 30.dp))
         }
     }
 }
