@@ -61,7 +61,9 @@ fun TampilData(
                 Spacer(modifier = Modifier.height(10.dp))
                 Button(
                     modifier = Modifier.fillMaxWidth(),
-                    onClick = onBackBtnClick) {}
+                    onClick = onBackBtnClick) {
+                    Text(text = stringResource(id = "Back"))
+                }
 
             }
         }
