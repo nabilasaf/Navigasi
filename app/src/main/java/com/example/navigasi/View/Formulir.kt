@@ -53,6 +53,7 @@ fun FormIsian(
                 .width(width = 250.dp),
                 thickness = 1.dp,
                 color = Color.Red)
+            OutlinedTextField()
         }
     }
 }
