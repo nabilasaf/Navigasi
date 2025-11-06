@@ -67,7 +67,9 @@ fun FormIsian(
                 )
             Spacer(modifier = Modifier.height(height = 30.dp))
             Button(modifier = Modifier.fillMaxWidth(fraction = 1f),
-               onClick = OnSubmitBtnClick )) { }
+               onClick = OnSubmitBtnClick ) {
+                Text(stringResource(id = "submit"))
+            }
         }
     }
 }
